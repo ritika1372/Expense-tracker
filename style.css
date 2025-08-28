@@ -1,0 +1,82 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1e1e2f;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 350px;
+  width: 100%;
+  background: #2a2a40;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px cyan;
+}
+
+h2, h3, h4 {
+  text-align: center;
+}
+
+.money {
+  font-size: 20px;
+}
+
+.plus {
+  color: lightgreen;
+}
+
+.minus {
+  color: red;
+}
+
+.inc-exp-container {
+  display: flex;
+  justify-content: space-between;
+  background: #33334d;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.list li {
+  background: #3a3a5d;
+  color: white;
+  padding: 10px;
+  border-right: 5px solid;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.list li.plus {
+  border-color: lightgreen;
+}
+
+.list li.minus {
+  border-color: red;
+}
+
+form input, form button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: cyan;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
